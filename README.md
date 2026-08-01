@@ -44,7 +44,10 @@ curl http://localhost:8000/temas
 
 ```bash
 cd mobile_app
-pip install -r requirements_mobile.txt
+pip install -r requirements_mobile.txt #en caso de que arroje un error en el "kivy" revisar la version de python instalada
+                                        #si esta es 3.12 o superior la solucion debera ser
+python -m pip install --upgrade pip wheel setuptools #linea de correccion
+python -m pip install "kivy[base]" --no-cache-dir  #linea de correccion dos, ambas son UNICAMENTE SI EL KIVY NO FUNCIONA
 python main.py
 ```
 
