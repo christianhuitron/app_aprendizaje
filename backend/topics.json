@@ -1,0 +1,39 @@
+{
+  "matematicas": {
+    "nombre": "Matemáticas básicas",
+    "preguntas": {
+      "facil": [
+        {"id": "mat_f1", "texto": "¿Cuánto es 7 + 5?", "opciones": ["10", "11", "12", "13"], "respuesta": "12"},
+        {"id": "mat_f2", "texto": "¿Cuánto es 9 - 4?", "opciones": ["3", "4", "5", "6"], "respuesta": "5"},
+        {"id": "mat_f3", "texto": "¿Cuánto es 3 x 3?", "opciones": ["6", "9", "12", "3"], "respuesta": "9"}
+      ],
+      "medio": [
+        {"id": "mat_m1", "texto": "¿Cuánto es 12 x 8?", "opciones": ["96", "86", "104", "90"], "respuesta": "96"},
+        {"id": "mat_m2", "texto": "¿Cuál es el resultado de 144 / 12?", "opciones": ["10", "11", "12", "14"], "respuesta": "12"},
+        {"id": "mat_m3", "texto": "¿Cuánto es 15% de 200?", "opciones": ["20", "25", "30", "35"], "respuesta": "30"}
+      ],
+      "dificil": [
+        {"id": "mat_d1", "texto": "Resuelve: 2x + 6 = 20. ¿Cuánto vale x?", "opciones": ["5", "6", "7", "8"], "respuesta": "7"},
+        {"id": "mat_d2", "texto": "¿Cuál es la raíz cuadrada de 169?", "opciones": ["11", "12", "13", "14"], "respuesta": "13"},
+        {"id": "mat_d3", "texto": "Si un triángulo tiene ángulos de 50° y 60°, ¿cuánto mide el tercero?", "opciones": ["60°", "70°", "80°", "90°"], "respuesta": "70°"}
+      ]
+    }
+  },
+  "ingles": {
+    "nombre": "Inglés - vocabulario",
+    "preguntas": {
+      "facil": [
+        {"id": "ing_f1", "texto": "¿Cómo se dice 'casa' en inglés?", "opciones": ["House", "Horse", "Mouse", "Hose"], "respuesta": "House"},
+        {"id": "ing_f2", "texto": "¿Cómo se dice 'perro' en inglés?", "opciones": ["Cat", "Dog", "Bird", "Fish"], "respuesta": "Dog"}
+      ],
+      "medio": [
+        {"id": "ing_m1", "texto": "¿Cuál es el pasado de 'go'?", "opciones": ["Goed", "Went", "Gone", "Going"], "respuesta": "Went"},
+        {"id": "ing_m2", "texto": "¿Qué significa 'although'?", "opciones": ["Porque", "Aunque", "Entonces", "Además"], "respuesta": "Aunque"}
+      ],
+      "dificil": [
+        {"id": "ing_d1", "texto": "¿Cuál es el sinónimo de 'meticulous'?", "opciones": ["Careless", "Thorough", "Fast", "Lazy"], "respuesta": "Thorough"},
+        {"id": "ing_d2", "texto": "Completa: 'Had I known, I ___ have come.'", "opciones": ["would", "will", "did", "do"], "respuesta": "would"}
+      ]
+    }
+  }
+}
