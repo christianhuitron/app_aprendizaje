@@ -31,8 +31,9 @@ correctamente, subiendo y bajando de nivel según aciertos/errores.
 cd backend
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY="tu-api-key"   # opcional, si no la pones usa explicaciones de respaldo
-uvicorn main:app --host 0.0.0.0 --port 8000 --reload
-```
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload #si no corre el uvicorn instalelo con el siguiente vomando UNICAMENTE SI NO SE INSTALO CORRECTAMENTE
+python3 -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+``` 
 
 Prueba rápida:
 ```bash
